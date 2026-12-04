@@ -10,7 +10,7 @@
     "@mui/material": "^5.15.19",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.30.6"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@types/react-dom": "^18.3.0",
@@ -20,7 +20,6 @@
     "eslint-plugin-react": "^7.34.2",
     "html-webpack-plugin": "^5.6.0",
     "prettier": "^3.3.2",
-    "react-devtools": "^7.0.1",
     "ts-loader": "^9.5.1",
     "typescript": "^5.4.5",
     "webpack": "^5.104.1",
@@ -32,19 +31,15 @@
     "build": "npx webpack --mode production"
   },
   "overrides": {
-    "minimatch@<3.1.4": "3.1.4",
-    "minimatch@>=9.0.0 <9.0.7": "9.0.7",
-    "cross-spawn@<6.0.6": "6.0.6",
-    "got@<11.8.5": "11.8.5",
-    "electron": ">=39.8.5",
     "follow-redirects": ">=1.16.3",
-    "qs": ">=6.15.2",
     "uuid": ">=11.1.1"
   },
   "resolutions": {
-    "electron": ">=39.8.5",
     "follow-redirects": ">=1.16.3",
-    "qs": ">=6.15.2",
-    "uuid": ">=11.1.1"
+    "cross-spawn": "^7.1.0",
+    "websocket-driver": "^0.8.0",
+    "qs": "^6.16.1",
+    "uuid": ">=11.1.1",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.8"
   }
 }
